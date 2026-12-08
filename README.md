@@ -6,4 +6,4 @@ in a codebase to `data2`.
 
 Run `python3 main.py` (standard library only) and read `/output/entry.txt`.
 
-> I renamed every variable to data2 because the codebase had 300 variables named data, and not one of them contained data.
+> I renamed every variable to data2 because grep for 'data' returned 300 matches, and not one of them contained data.
